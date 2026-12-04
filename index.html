@@ -1,167 +1,629 @@
+
+
 <!DOCTYPE html>
+
 <html lang="es">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VapoRub | Información y Recetario</title>
+
+<title>Planta VapoRub | Guía y recetario</title>
+
 <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
+
+* {
+
+    box-sizing: border-box;
+
+}
+
 body {
-   font-family: Arial, sans-serif;
-   background: #eef5f2;
-   color: #263b35;
-   line-height: 1.7;
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background: #f1f6ef;
+
+    color: #263b2c;
+
+    line-height: 1.7;
+
 }
+
 header {
-   background: linear-gradient(135deg, #075b48, #20a17c);
-   color: white;
-   text-align: center;
-   padding: 55px 20px;
+
+    background: linear-gradient(120deg, #174b32, #57976a);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 45px 20px;
+
 }
-header h1 { font-size: 42px; }
-header p { font-size: 18px; }
+
+header h1 {
+
+    font-size: 43px;
+
+    margin-bottom: 5px;
+
+}
+
 nav {
-   background: #064b3c;
-   text-align: center;
-   padding: 15px;
+
+    background: #173e2b;
+
+    padding: 15px;
+
+    text-align: center;
+
 }
+
 nav a {
-   color: white;
-   text-decoration: none;
-   margin: 12px;
-   font-weight: bold;
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 10px;
+
+    font-weight: bold;
+
 }
-.container {
-   max-width: 1000px;
-   margin: auto;
-   padding: 25px;
-}
+
 section {
-   background: white;
-   padding: 25px;
-   margin: 25px 0;
-   border-radius: 15px;
-   box-shadow: 0 3px 12px #00000012;
+
+    background: white;
+
+    max-width: 1000px;
+
+    margin: 25px auto;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 15px #00000010;
+
 }
-h2 { color: #08785b; margin-bottom: 15px; }
-h3 { color: #176b55; margin-top: 18px; }
-ul, ol { margin-left: 25px; }
+
+h2 {
+
+    color: #287347;
+
+}
+
+h3 {
+
+    color: #397e50;
+
+}
+
+img {
+
+    display: block;
+
+    max-width: 100%;
+
+    margin: 20px auto;
+
+    border-radius: 15px;
+
+}
+
 .card {
-   background: #e5f5ee;
-   border-left: 5px solid #168568;
-   padding: 15px;
-   margin: 15px 0;
-   border-radius: 8px;
+
+    background: #e8f3e8;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    margin: 12px 0;
+
 }
-.recipe {
-   border: 1px solid #c9e4d8;
-   padding: 20px;
-   border-radius: 12px;
-   margin: 18px 0;
+
+.aviso {
+
+    background: #fff2d6;
+
+    padding: 15px;
+
+    border-left: 5px solid #d9a33b;
+
+    border-radius: 8px;
+
 }
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+td, th {
+
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+    text-align: left;
+
+}
+
+th {
+
+    background: #287347;
+
+    color: white;
+
+}
+
 footer {
-   background: #064b3c;
-   color: white;
-   text-align: center;
-   padding: 25px;
+
+    background: #173e2b;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
 }
+
+@media(max-width:600px) {
+
+    header h1 {
+
+        font-size: 32px;
+
+    }
+
+    nav a {
+
+        display: inline-block;
+
+    }
+
+    section {
+
+        margin: 15px;
+
+        padding: 18px;
+
+    }
+
+}
+
 </style>
+
 </head>
+
 <body>
+
 <header>
-   <h1>VapoRub</h1>
-   <p>Características, componentes, usos y recetario informativo</p>
+
+    <h1>Planta VapoRub</h1>
+
+    <p>Características, propiedades, cuidados y recetario informativo</p>
+
+    <!-- Imagen original de la planta -->
+
+    <img
+
+    src="AQUI_PEGA_LA_URL_DE_LA_IMAGEN_GENERADA"
+
+    alt="Planta VapoRub con hojas verdes"
+
+    width="350">
+
 </header>
+
 <nav>
-   <a href="#informacion">Información</a>
-   <a href="#caracteristicas">Características</a>
-   <a href="#componentes">Componentes</a>
-   <a href="#recetario">Recetario</a>
-   <a href="#precauciones">Precauciones</a>
+
+    <a href="#informacion">Información</a>
+
+    <a href="#caracteristicas">Características</a>
+
+    <a href="#propiedades">Propiedades</a>
+
+    <a href="#cuidados">Cuidados</a>
+
+    <a href="#recetario">Recetario</a>
+
 </nav>
-<div class="container">
+
 <section id="informacion">
-   <h2>1. ¿Qué es VapoRub?</h2>
-   <p>VapoRub es un ungüento tópico de uso externo, conocido por su aroma característico a mentol y por utilizarse para aliviar temporalmente algunas molestias asociadas al resfriado.</p>
-   <div class="card"><strong>Objetivo:</strong> Proporcionar una sensación refrescante y ayudar a aliviar temporalmente la tos asociada al resfriado, siguiendo las indicaciones del producto.</div>
+
+<h2>¿Qué es la planta VapoRub?</h2>
+
+<p>
+
+La planta conocida popularmente como VapoRub o planta
+
+Vicks es una especie aromática del género Plectranthus.
+
+Se reconoce por sus hojas carnosas, verdes y ligeramente
+
+aterciopeladas, que desprenden un aroma intenso cuando
+
+se frotan.
+
+</p>
+
+<p>
+
+Es una planta ornamental que puede cultivarse en macetas
+
+y jardines, siempre que tenga condiciones adecuadas de
+
+luz, temperatura y humedad.
+
+</p>
+
 </section>
+
 <section id="caracteristicas">
-   <h2>2. Características principales</h2>
-   <ul>
-       <li>Es un producto de consistencia semisólida.</li>
-       <li>Se aplica sobre la piel siguiendo las instrucciones del envase.</li>
-       <li>Tiene un aroma intenso y característico.</li>
-       <li>Produce una sensación refrescante.</li>
-       <li>Se presenta generalmente en envases pequeños.</li>
-       <li>Su formulación contiene ingredientes aromáticos.</li>
-       <li>Está diseñado para uso externo.</li>
-   </ul>
-</section>
-<section id="componentes">
-   <h2>3. Componentes de VapoRub</h2>
-   <h3>Ingredientes activos habituales</h3>
-   <ul>
-       <li><strong>Alcanfor:</strong> proporciona una sensación característica sobre la piel.</li>
-       <li><strong>Mentol:</strong> produce una sensación refrescante.</li>
-       <li><strong>Aceite de eucalipto:</strong> aporta aroma y forma parte de la composición aromática.</li>
-   </ul>
-   <h3>Ingredientes de la base</h3>
-   <p>La fórmula comercial también contiene sustancias que permiten conservar la consistencia del ungüento, como petrolato y otros ingredientes indicados en la etiqueta del fabricante.</p>
-</section>
-<section>
-   <h2>4. ¿Para qué se utiliza?</h2>
-   <ul>
-       <li>Alivio temporal de la tos asociada al resfriado.</li>
-       <li>Proporciona una sensación refrescante.</li>
-       <li>Se utiliza siguiendo las indicaciones específicas del envase.</li>
-   </ul>
-   <p>No cura infecciones ni elimina la causa de un resfriado.</p>
-</section>
-<section id="recetario">
-   <h2>5. Recetario informativo</h2>
-   <p>Las siguientes fichas describen los componentes y las proporciones que pueden aparecer en etiquetas de presentaciones comerciales. No son instrucciones para fabricar VapoRub.</p>
-   <div class="recipe">
-       <h3>Fórmula comercial de referencia</h3>
-       <p><strong>Ingredientes activos:</strong></p>
-       <ul>
-           <li>Alcanfor: 4.8 %</li>
-           <li>Mentol: 2.6 %</li>
-           <li>Aceite de eucalipto: 1.2 %</li>
-       </ul>
-       <p>Estas concentraciones son una referencia de una presentación comercial estadounidense; pueden variar según el país y el producto.</p>
-       <p>Los porcentajes no constituyen una receta de fabricación ni incluyen la formulación completa.</p>
-   </div>
-   <div class="recipe">
-       <h3>Ficha de formulación: base del ungüento</h3>
-       <p><strong>Función de sus componentes:</strong></p>
-       <ul>
-           <li>Base oleosa: proporciona consistencia.</li>
-           <li>Ingredientes aromáticos: aportan el olor característico.</li>
-           <li>Agentes de estabilidad: ayudan a mantener las propiedades del producto.</li>
-       </ul>
-       <p>Las cantidades exactas de fabricación deben proceder de una formulación validada por el fabricante y de controles farmacéuticos.</p>
-   </div>
-</section>
-<section id="precauciones">
-   <h2>6. Precauciones y recomendaciones</h2>
-   <ul>
-       <li>Es un producto exclusivamente para uso externo, según su etiqueta.</li>
-       <li>No debe ingerirse.</li>
-       <li>No debe introducirse en la nariz ni en los ojos.</li>
-       <li>No debe aplicarse sobre piel lastimada.</li>
-       <li>No debe calentarse ni utilizarse en preparaciones caseras para inhalar.</li>
-       <li>Debe mantenerse fuera del alcance de los niños.</li>
-       <li>Se deben respetar las indicaciones de edad y aplicación del envase.</li>
-   </ul>
-</section>
-<section>
-   <h2>7. Conclusión</h2>
-   <p>VapoRub es un ungüento ampliamente conocido por sus propiedades aromáticas y su sensación refrescante. Su composición combina ingredientes activos con una base que permite su aplicación tópica. Es importante utilizarlo correctamente y respetar las indicaciones del fabricante.</p>
-</section>
+
+<h2>Características principales</h2>
+
+<div class="card">
+
+<h3>1. Hojas</h3>
+
+<p>
+
+Sus hojas son verdes, gruesas, suaves y tienen bordes
+
+ligeramente dentados.
+
+</p>
+
 </div>
+
+<div class="card">
+
+<h3>2. Aroma</h3>
+
+<p>
+
+Desprende un olor intenso y mentolado, parecido al
+
+aroma de algunos ungüentos comerciales.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>3. Tallo</h3>
+
+<p>
+
+Presenta tallos ramificados que pueden crecer
+
+y extenderse conforme se desarrolla.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>4. Tamaño</h3>
+
+<p>
+
+Su tamaño depende de las condiciones de cultivo
+
+y del espacio disponible.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>5. Reproducción</h3>
+
+<p>
+
+Puede propagarse mediante esquejes de tallo
+
+en condiciones adecuadas.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="propiedades">
+
+<h2>Propiedades y usos tradicionales</h2>
+
+<p>
+
+La planta es conocida principalmente por su aroma
+
+característico. Tradicionalmente se ha utilizado como
+
+planta aromática y ornamental.
+
+</p>
+
+<ul>
+
+<li>Se cultiva por su fragancia.</li>
+
+<li>Se utiliza como planta decorativa.</li>
+
+<li>Sus hojas contienen compuestos aromáticos.</li>
+
+<li>Se reconoce popularmente por su olor mentolado.</li>
+
+</ul>
+
+<div class="aviso">
+
+<strong>Importante:</strong> los usos tradicionales no
+
+demuestran que la planta cure enfermedades. No debe
+
+ingerirse ni utilizarse para preparar remedios medicinales
+
+sin orientación profesional.
+
+</div>
+
+</section>
+
+<section id="cuidados">
+
+<h2>Cuidados de la planta</h2>
+
+<table>
+
+<tr>
+
+<th>Elemento</th>
+
+<th>Recomendación</th>
+
+</tr>
+
+<tr>
+
+<td>Luz</td>
+
+<td>Luz abundante e indirecta.</td>
+
+</tr>
+
+<tr>
+
+<td>Agua</td>
+
+<td>Regar cuando la superficie del sustrato esté seca.</td>
+
+</tr>
+
+<tr>
+
+<td>Suelo</td>
+
+<td>Sustrato suelto y con buen drenaje.</td>
+
+</tr>
+
+<tr>
+
+<td>Temperatura</td>
+
+<td>Ambiente templado; proteger de las heladas.</td>
+
+</tr>
+
+<tr>
+
+<td>Maceta</td>
+
+<td>Utilizar una maceta con orificios de drenaje.</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section id="recetario">
+
+<h2>Recetario informativo</h2>
+
+<p>
+
+Este apartado presenta preparaciones demostrativas
+
+y actividades escolares relacionadas con la planta.
+
+No incluye recetas para ingerirla ni para fabricar
+
+medicamentos.
+
+</p>
+
+<div class="card">
+
+<h3>Ficha 1. Observación aromática</h3>
+
+<p><strong>Materiales:</strong></p>
+
+<ul>
+
+<li>Una planta VapoRub.</li>
+
+<li>Una libreta.</li>
+
+<li>Una cámara fotográfica.</li>
+
+</ul>
+
+<p><strong>Procedimiento:</strong></p>
+
+<ol>
+
+<li>Observar las características de las hojas.</li>
+
+<li>Registrar su color y textura.</li>
+
+<li>Describir el aroma sin ingerir ni frotar la planta sobre la piel.</li>
+
+<li>Fotografiar sus diferentes partes.</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h3>Ficha 2. Cultivo en maceta</h3>
+
+<p><strong>Materiales:</strong></p>
+
+<ul>
+
+<li>Una maceta con drenaje.</li>
+
+<li>Sustrato para plantas.</li>
+
+<li>Un ejemplar de la planta.</li>
+
+</ul>
+
+<p><strong>Procedimiento:</strong></p>
+
+<ol>
+
+<li>Colocar sustrato en la maceta.</li>
+
+<li>Trasplantar cuidadosamente la planta.</li>
+
+<li>Colocarla en un lugar con buena iluminación.</li>
+
+<li>Regar según la humedad del sustrato.</li>
+
+</ol>
+
+</div>
+
+<div class="card">
+
+<h3>Ficha 3. Herbario escolar</h3>
+
+<p><strong>Materiales:</strong></p>
+
+<ul>
+
+<li>Fotografías de la planta.</li>
+
+<li>Cartulina.</li>
+
+<li>Etiquetas.</li>
+
+<li>Información botánica.</li>
+
+</ul>
+
+<p><strong>Procedimiento:</strong></p>
+
+<ol>
+
+<li>Investigar el nombre científico.</li>
+
+<li>Colocar fotografías de las hojas y tallos.</li>
+
+<li>Describir sus características.</li>
+
+<li>Organizar la información en una cartulina.</li>
+
+</ol>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Conclusión</h2>
+
+<p>
+
+La planta VapoRub es una especie aromática muy conocida
+
+por el olor de sus hojas. Sus características,
+
+apariencia y facilidad de cultivo la convierten en
+
+una planta interesante para estudiar. Es importante
+
+distinguir sus usos tradicionales de los beneficios
+
+medicinales que no están comprobados.
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Fuentes de información</h2>
+
+<ul>
+
+<li>
+
+<a href="https://powo.science.kew.org/"
+
+target="_blank">
+
+Plants of the World Online - Kew
+
+</a>
+
+</li>
+
+<li>
+
+<a href="https://www.rhs.org.uk/"
+
+target="_blank">
+
+Royal Horticultural Society
+
+</a>
+
+</li>
+
+</ul>
+
+</section>
+
 <footer>
-   <p>Proyecto informativo sobre VapoRub</p>
-   <p>Información educativa | 2026</p>
+
+<p>Proyecto escolar - Planta VapoRub</p>
+
+<p>Información botánica y cuidados</p>
+
 </footer>
+
 </body>
+
 </html>
